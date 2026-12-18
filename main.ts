@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 const LIMIT = 140;
 const line =
-  'Dad said "never pay for what you can do yourself" — three weekends, one flooded bathroom, and a plumber who now charges me a loyalty fee.';
+  'Dad said "never pay for what you can do yourself" — three weekends, two flooded bathrooms, and my plumber charges a frequent-flooder fee.';
 
 if (line.length === 0 || line.length > LIMIT || line.includes("\n")) {
   throw new Error(`entry must be one line of 1-${LIMIT} characters, got ${line.length}`);
